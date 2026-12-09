@@ -1,20 +1,20 @@
 {
-  "name": "torch_einops_utils",
-  "package": "torch-einops-utils",
-  "version": "1.0.0",
-  "title": "مكتبة torch_einops_utils — مكتبة torch_einops_utils للغة APL للغة APL",
-  "description": "مكتبة torch_einops_utils للغة APL. كلمات عربية للغة APL تلف حزمة torch_einops_utils.",
-  "entry": "torch_einops_utils_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "torch-einops-utils"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "torch_einops_utils"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-torch_einops_utils"
+ "name": "torch_einops_utils",
+ "package": "torch-einops-utils",
+ "version": "1.0.0",
+ "title": "مكتبة torch_einops_utils للغة APL",
+ "description": "مكتبة torch_einops_utils للغة APL. كلمات عربية للغة APL تلف حزمة torch_einops_utils.",
+ "entry": "torch_einops_utils_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "torch-einops-utils"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "torch_einops_utils"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-torch_einops_utils"
 }
