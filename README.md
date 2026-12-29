@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة torch_einops_utils للغة APL
 
 مكتبة torch_einops_utils للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `torch_einops_utils`.
